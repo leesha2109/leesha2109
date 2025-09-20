@@ -27,6 +27,4 @@
   <a href="https://portfolio.com"><img src="https://skillicons.dev/icons?i=vercel" height="50"/></a>
 </p>
 
----
-
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0072ff,100:00c6ff&height=100&section=footer)
